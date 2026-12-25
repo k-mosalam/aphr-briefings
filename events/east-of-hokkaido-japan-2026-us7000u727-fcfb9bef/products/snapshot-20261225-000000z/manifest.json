@@ -1,0 +1,76 @@
+{
+  "counts": {
+    "facts_cited": 18,
+    "facts_total": 144,
+    "sources": 17
+  },
+  "product_type": "snapshot_briefing",
+  "title": "East of Hokkaido, Japan",
+  "generated_at": "2026-12-25T00:04:42.866934Z",
+  "content_path": "content.html",
+  "event_title": "East of Hokkaido, Japan",
+  "schema_version": "1.0",
+  "event_date": "2026-12-18",
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "Introduction"
+    },
+    {
+      "id": "building",
+      "title": "Building Damage"
+    },
+    {
+      "id": "infrastructure",
+      "title": "Infrastructure Impact"
+    },
+    {
+      "id": "resilience",
+      "title": "Resilience and Recovery"
+    },
+    {
+      "id": "references",
+      "title": "References"
+    }
+  ],
+  "assets": {
+    "intensity_image": "assets/intensity.jpg",
+    "pager_images": [
+      "assets/pager_1.png",
+      "assets/pager_2.png"
+    ]
+  },
+  "bundle_type": "aphr_web_product",
+  "evidence": {
+    "package_id": "pkg_d45d1d3d499fa03fe29b25a87375eb784b68f7fa45d9ca21f29f603650ad1d1a",
+    "schema_version": "1.0",
+    "event_context_hash": "55473a1edf1b083ac5d67245086e7e03097134e9a788add6dd8ed672cb405fc6"
+  },
+  "event": {
+    "event_id": "us7000u727",
+    "event_context_hash": "55473a1edf1b083ac5d67245086e7e03097134e9a788add6dd8ed672cb405fc6",
+    "origin": {
+      "source": "usgs",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+      "time_utc": "2026-12-18T12:54:45Z",
+      "latitude": 44.0264,
+      "longitude": 147.6085,
+      "depth_km": 79.744,
+      "magnitude": 7.1,
+      "magnitude_type": "mww",
+      "place": "East of Hokkaido, Japan",
+      "country_name": null,
+      "country_code": null,
+      "pager_alert": "yellow"
+    }
+  },
+  "snapshot": {
+    "event_id": "us7000u727",
+    "run_id": "us7000u727__20261225T000000Z",
+    "snapshot_id": "us7000u727__20261225T000000Z",
+    "snapshot_time": "2026-12-25T00:00:00Z",
+    "status": "completed"
+  },
+  "event_slug": "east-of-hokkaido-japan-2026-us7000u727-fcfb9bef",
+  "product_slug": "snapshot-20261225-000000z"
+}
