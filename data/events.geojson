@@ -25,10 +25,10 @@
     "country": null,
     "region": "Europe",
     "pager_alert": "yellow",
-    "pager_as_of": "2026-12-24T00:00:00Z",
+    "pager_as_of": "2026-12-26T00:00:00Z",
     "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
-    "snapshots": 4,
-    "latest_snapshot": "2026-12-24T00:00:00+00:00",
+    "snapshots": 5,
+    "latest_snapshot": "2026-12-26T00:00:00+00:00",
     "temporal_analysis": false,
     "expert_reviewed": false
    }

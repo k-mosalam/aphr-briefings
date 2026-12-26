@@ -78,9 +78,23 @@
       "summary": "Website-ready APHR snapshot briefing with 16 sources and 17/156 cited facts.",
       "manifest_path": "products/snapshot-20261224-000000z/manifest.json",
       "snapshot_time": "2026-12-24T00:00:00Z"
+    },
+    {
+      "slug": "snapshot-20261226-000000z",
+      "title": "Snapshot briefing · Dec 26, 2026",
+      "product_type": "snapshot_briefing",
+      "generated_at": "2026-12-26T00:03:21.325616Z",
+      "counts": {
+        "facts_cited": 22,
+        "facts_total": 147,
+        "sources": 17
+      },
+      "summary": "Website-ready APHR snapshot briefing with 17 sources and 22/147 cited facts.",
+      "manifest_path": "products/snapshot-20261226-000000z/manifest.json",
+      "snapshot_time": "2026-12-26T00:00:00Z"
     }
   ],
-  "latest_product_slug": "snapshot-20261224-000000z",
+  "latest_product_slug": "snapshot-20261226-000000z",
   "origin": {
     "source": "usgs",
     "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
@@ -95,6 +109,6 @@
     "country_name": null,
     "country_code": null,
     "pager_alert": "yellow",
-    "as_of": "2026-12-24T00:00:00Z"
+    "as_of": "2026-12-26T00:00:00Z"
   }
 }
